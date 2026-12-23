@@ -1,3 +1,10 @@
+import heroBuilding from '../assets/images/indian_hero_building_1797659944763.jpg';
+import residential from '../assets/images/indian_residential_home_1797659944165.jpg';
+import commercial from '../assets/images/indian_commercial_building_1797659945852.jpg';
+import civilSite from '../assets/images/indian_civil_site_1797659945511.jpg';
+import interior from '../assets/images/indian_interior_flat_1797659945851.jpg';
+import archDetail from '../assets/images/indian_facade_detail_1797659946480.jpg';
+
 export type PageId =
   | 'home'
   | 'about'
@@ -36,12 +43,12 @@ export const BUSINESS = {
 } as const;
 
 export const IMAGES = {
-  heroBuilding: '/src/assets/images/indian_hero_building_1797659944763.jpg',
-  residential: '/src/assets/images/indian_residential_home_1797659944165.jpg',
-  commercial: '/src/assets/images/indian_commercial_building_1797659945852.jpg',
-  civilSite: '/src/assets/images/indian_civil_site_1797659945511.jpg',
-  interior: '/src/assets/images/indian_interior_flat_1797659945851.jpg',
-  archDetail: '/src/assets/images/indian_facade_detail_1797659946480.jpg',
+  heroBuilding,
+  residential,
+  commercial,
+  civilSite,
+  interior,
+  archDetail,
 } as const;
 
 export interface ServiceItem {
